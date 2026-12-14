@@ -1,0 +1,36 @@
+============================================================
+QUEST 1: THE SECRET SAUCE — GAME JUICE IN CELESTE
+============================================================
+
+Chosen Game: Celeste
+
+1. Visual Magic — Dash Screen Shake & Particle Burst
+- What happens: Whenever Madeline dashes, a brief directional camera shake triggers, a burst of cyan/pink particles trails behind her, and a quick silhouette afterimage fades out.
+- Why it feels satisfying: The micro screen shake and particle burst give an ordinary movement ability real physical weight and momentum—every dash feels explosive and intentional.
+
+2. Sound Goodies — Strawberry Collection Arpeggio & Crystal Pop
+- What happens: Touching a floating strawberry plays a bright, ascending chime, and collecting it safely on solid ground plays a crisp, multi-note reward fanfare; refill crystals snap with a glassy pop.
+- Why it feels satisfying: Clear, musical audio cues reward risky platforming without breaking flow, turning every collectible into an instant dopamine hit.
+
+3. Movement Matters — Coyote Time & Corner Correction
+- What happens: If you press jump a few frames after stepping off a ledge (coyote time) or clip the edge of a block while dashing/jumping (corner correction), the game nudges you cleanly onto/past the surface instead of killing you.
+- Why it feels satisfying: The controls feel ultra-responsive and fair—the game interprets what the player *meant* to do, making tight precision platforming feel buttery smooth instead of frustrating.
+
+4. Instant Feedback — Hair Color & Freeze-Frames (Hitstop)
+- What happens: Madeline's hair changes color immediately to show dash state (red = dash ready, blue = spent, flashing = low stamina), and dashing into a crystal or bumper pauses the game for a few frames (hitstop).
+- Why it feels satisfying: You never have to look away from your character to read a HUD meter—your state is readable in peripheral vision, and hitstop makes impacts feel punchy.
+
+5. Little Rewards — Chapter Complete Stamps & Death Counter Philosophy
+- What happens: Finishing a chapter stamps your journal with collected strawberries and crystal hearts, while the game frames your death count as a badge of learning ("Be proud of your death count").
+- Why it feels satisfying: Even failures feel constructive, and every finished screen/chapter gives a tangible visual keepsake of your persistence.
+
+============================================================
+QUEST 2: WHO'S BEHIND THE CONTROLLER?
+============================================================
+
+- Name: Sanjai Gopal (GitHub: Sanjai-Gopal)
+- College: Sri Krishna College of Engineering and Technology (B.Tech AIDS, 2025-2029)
+- Favourite Games: Celeste, Hollow Knight, Portal 2, and classic Game Boy titles
+- GameDev Experience: Just getting started—exploring how small polish details ("game juice"), physics feel, and clean state machines make games fun to play.
+- Most Excited to Learn: Game feel, shaders, 2D/3D movement systems, and collaborating with other builders in OpenCode '26.
+- Fun Fact: I love dissecting why a jump or button press in a game feels "right" down to the frame!
